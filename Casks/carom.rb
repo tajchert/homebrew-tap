@@ -1,6 +1,6 @@
 cask "carom" do
-  version "1.1.1,macos-v1.1.1"
-  sha256 "42e3a4d7f17eac4b326eec6e79ab521cc34c399cf537642d1504689ca3f1b004"
+  version "1.1.2,macos-v1.1.2"
+  sha256 "bcda05452cf3129782c9667561a3e3e1e80324a5cc8d2d34597a02c86cc798ce"
 
   url "https://github.com/tajchert/carom/releases/download/#{version.csv.second}/Carom-#{version.csv.first}-macos.zip"
   name "Carom"
