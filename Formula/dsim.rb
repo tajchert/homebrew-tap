@@ -1,8 +1,8 @@
 class Dsim < Formula
   desc "Use droidsim (android apksim) from coding agents and Android Studio"
   homepage "https://github.com/tajchert/dsim"
-  url "https://github.com/tajchert/dsim/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "2b77578791d2825505f197a9b971188aebe5988daa18cb9be3720f7bbfc86ee1"
+  url "https://github.com/tajchert/dsim/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "2c3a02de924b08f9714d63ddbb0765010ac08c2db63d56d369dddc22cd7d1e8d"
   license "MIT"
   head "https://github.com/tajchert/dsim.git", branch: "main"
 
